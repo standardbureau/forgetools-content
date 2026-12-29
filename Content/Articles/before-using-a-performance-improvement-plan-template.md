@@ -1,7 +1,9 @@
 ---
 title: Before You Use a Performance Improvement Plan Template, Check These Five Things
 slug: before-using-a-performance-improvement-plan-template
-status: draft
+status: published
+published_date: 2026-12-29
+approved_by: Dave, December 29, 2026
 target_url: https://www.managerforge.com/insights/before-using-a-performance-improvement-plan-template
 source_idea: Draftwell weekly report for managerforge.com, December 27, 2026 (article idea 3, FOR2-4)
 excerpt: A PIP template is easy to find. Deciding whether you should open it is the hard part. Five things to check first, and what to do when the answer is no.
